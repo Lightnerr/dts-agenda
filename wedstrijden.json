@@ -46,5 +46,13 @@
     "uit": "DTS '35 Ede 4",
     "accommodatie": "Sportpark Hoekelumse Eng",
     "url": "https://www.dtsede.nl/match-details?wedstrijdcode=20915511"
+  },
+  "20923537": {
+    "code": "20923537",
+    "start": "2027-01-23T12:00:00+01:00",
+    "thuis": "WAVV 2",
+    "uit": "DTS '35 Ede 4",
+    "accommodatie": "Sportpark Van Ketwich Verschuur",
+    "url": "https://www.dtsede.nl/match-details?wedstrijdcode=20923537"
   }
 }

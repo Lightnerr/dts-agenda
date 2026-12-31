@@ -54,5 +54,13 @@
     "uit": "DTS '35 Ede 4",
     "accommodatie": "Sportpark Van Ketwich Verschuur",
     "url": "https://www.dtsede.nl/match-details?wedstrijdcode=20923537"
+  },
+  "20915847": {
+    "code": "20915847",
+    "start": "2027-01-30T12:30:00+01:00",
+    "thuis": "DTS '35 Ede 4",
+    "uit": "v.v. Veenendaal 2",
+    "accommodatie": "Sportpark Inschoten",
+    "url": "https://www.dtsede.nl/match-details?wedstrijdcode=20915847"
   }
 }
